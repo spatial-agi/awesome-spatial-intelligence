@@ -3294,6 +3294,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 **2026**
 
+- [**Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.32177) <!-- 10-26 -->
 - [**Atlas: A World Model for Spatial Intelligence** ![Paper][venue-project]](https://www.worldlabs.ai/blog/atlas) <!-- 26 -->
 - [**Code2Worlds-2: Physically Plausible Agent Harness for Embodied World Simulation** ![Paper][venue-arxiv]](https://arxiv.org/abs/2610.17651) [![Star](https://img.shields.io/github/stars/AIGeeksGroup/Code2Worlds-2.svg?style=social&label=Star)](https://github.com/AIGeeksGroup/Code2Worlds-2) <!-- 10-26 -->
 - [**ChronoAgentic: A Code-based Multi-Agent World Simulator for Physically Grounded Simulation Construction** ![Paper][venue-arxiv]](https://arxiv.org/abs/2605.14398) <!-- 05-26 -->
