@@ -2282,6 +2282,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 **2026**
 
+- [**Humans in Space: Benchmarking Dynamic Human-Grounded Spatial Reasoning** ![Paper][venue-arxiv]](https://arxiv.org/abs/2612.00948) [![Star](https://img.shields.io/github/stars/fleurs03/humans-in-space.svg?style=social&label=Star)](https://github.com/fleurs03/humans-in-space) <!-- 12-26 -->
 - [**World Pilot: Steering Vision-Language-Action Models with World-Action Priors** ![Paper][venue-arxiv]](https://arxiv.org/abs/2606.12403) [![Star](https://img.shields.io/github/stars/ZefuLin/WorldPilot.svg?style=social&label=Star)](https://github.com/ZefuLin/WorldPilot) <!-- 06-26 -->
 - [**World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis** ![Paper][venue-arxiv]](https://arxiv.org/abs/2606.05979) <!-- 06-26 -->
 
@@ -2411,6 +2412,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 | [BLINK](https://arxiv.org/abs/2404.12390) | 2024 | 3,807 | Image | Single | Exo | Real | VQA |
 | [NuScenes-SpatialQA](https://arxiv.org/abs/2504.03164) | 2025 | 3.3M+ | Video | Single / Multi | Ego / Exo | Real | VQA |
 | [VSI-Bench](https://arxiv.org/abs/2412.14171) · [Code](https://github.com/vision-x-nyu/thinking-in-space) | 2025 | 5,130 | Video | Single | Ego | Real | VQA |
+| [HiSpace](https://arxiv.org/abs/2612.00948) · [Code](https://github.com/fleurs03/humans-in-space) | 2026 | 6,000 | Video | Single | Exo | Real | VQA |
 | [VLM4D](https://arxiv.org/abs/2508.02095) | 2025 | ≈1,800 | Video | Single | Ego / Exo | Real | VQA |
 | [STI-Bench](https://arxiv.org/abs/2503.23765) | 2025 | 2,064 | Video | Single | Ego / Exo | Real | VQA |
 | [DSI-Bench](https://arxiv.org/abs/2510.18873) | 2025 | ≈1,700 | Video | Single | Undeclared | Real | VQA |
