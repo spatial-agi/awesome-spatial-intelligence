@@ -2158,6 +2158,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 **2026**
 
 - [**Chain-of-Thought Degrades Visual Spatial Reasoning Capabilities of Multimodal LLMs** ![Paper][venue-acl]](https://arxiv.org/abs/2604.16060) <!-- 04-26 -->
+- [**Unleashing Spatial Reasoning in Multimodal Large Language Models via Textual Representation Guided Reasoning** ![Paper][venue-acl]](https://arxiv.org/abs/2603.23404) <!-- 03-26 -->
 - [**Spatial Chain-of-Thought: Bridging Understanding and Generation Models for Spatial Reasoning Generation** ![Paper][venue-arxiv]](https://arxiv.org/abs/2602.11980) <!-- 02-26 -->
 - [**ACoT-VLA: Action Chain-of-Thought for Vision-Language-Action Models** ![Paper][venue-cvpr]](https://arxiv.org/abs/2601.11404) [![Star](https://img.shields.io/github/stars/AgibotTech/ACoT-VLA.svg?style=social&label=Star)](https://github.com/AgibotTech/ACoT-VLA) <!-- 01-26 -->
 
