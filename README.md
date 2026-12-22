@@ -1073,6 +1073,10 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 </p>
 <p align="center"><sub><b>Figure 6.6.</b> Depth estimation: four input configurations (top) and five overlapping method families with representative methods on an approximate emergence timeline (bottom).</sub></p>
 
+**2026**
+
+- [**Zero-shot World Models Are Developmentally Efficient Learners** ![Paper][venue-arxiv]](https://arxiv.org/abs/2604.10333) [![Star](https://img.shields.io/github/stars/awwkl/ZWM.svg?style=social&label=Star)](https://github.com/awwkl/ZWM) <!-- 04-26 -->
+
 **2025**
 
 - [**MonoLENS: Monocular Lightweight Efficient Network with Separable Convolutions for Self-Supervised Monocular Depth Estimation** ![Paper][venue-applied-sciences]](https://doi.org/10.3390/app151910393) <!-- 25 -->
