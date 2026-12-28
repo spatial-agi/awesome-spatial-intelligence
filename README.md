@@ -9,6 +9,12 @@
 </div>
 
 <p align="center">
+  <b>🌐 Language / 语言:</b>
+  <b>English</b> |
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
   <img src="assets/cover.jpg" width="72%" alt="Map of the five parts of the Spatial Intelligence handbook">
 </p>
 

@@ -1,3 +1,9 @@
+<p align="center">
+  <b>🌐 Language / 语言:</b>
+  <b>English</b> |
+  <a href="CONTRIBUTING.zh-CN.md">简体中文</a>
+</p>
+
 # Contributing to Awesome-Spatial-Intelligence
 
 Thanks for helping keep this list of spatial intelligence research up to date. This guide describes how to add a paper so that every entry stays consistent with the handbook and easy to scan.
