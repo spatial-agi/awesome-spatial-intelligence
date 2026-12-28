@@ -1,8 +1,4 @@
-<p align="center">
-  <b>🌐 Language / 语言:</b>
-  <b>English</b> |
-  <a href="CONTRIBUTING.zh-CN.md">简体中文</a>
-</p>
+<p align="center"><b>English</b> · <a href="CONTRIBUTING.zh-CN.md">简体中文</a></p>
 
 # Contributing to Awesome-Spatial-Intelligence
 
@@ -35,6 +31,10 @@ Out-of-scope: work that uses spatial terms only as vocabulary, and general-purpo
 One paper per pull request is preferred, unless the papers form an obvious cluster (a method and its benchmark, for example).
 
 ---
+
+## Chinese reading list
+
+[简体中文](README.zh-CN.md) links to one reading list per chapter. If you also update a translation, add the entry to the matching file in `zh-CN/` (for example, [Chapter 7](zh-CN/07.md)). Keep the original title after the translation, as in `**中文译名**（Original English Title）`, and use the same links, badges and date as in the English entry. Include the badge definition at the end of the chapter if it is new to that file.
 
 ## Entry format
 
