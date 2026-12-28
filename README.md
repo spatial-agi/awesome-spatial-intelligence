@@ -202,7 +202,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 1. Spatial Intelligence: A Rising AI Paradigm
 
-[Read Chapter 1](https://spatial-agi.github.io/read/chapter-1/) · [Chapter references](bib/chapters/01.md) · [本章中文清单](zh-CN/01.md)
+[Read Chapter 1](https://spatial-agi.github.io/read/chapter-1/) · [Chapter references](bib/chapters/01.md) · [本章中文清单](README.zh-CN.md#sec-1)
 
 <a name="sec-1-1"></a>
 
@@ -402,7 +402,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 2. A Definition in Motion: Revisiting Spatial Intelligence
 
-[Read Chapter 2](https://spatial-agi.github.io/read/chapter-2/) · [Chapter references](bib/chapters/02.md) · [本章中文清单](zh-CN/02.md)
+[Read Chapter 2](https://spatial-agi.github.io/read/chapter-2/) · [Chapter references](bib/chapters/02.md) · [本章中文清单](README.zh-CN.md#sec-2)
 
 <a name="sec-2-1"></a>
 
@@ -491,7 +491,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 4. Single-Modal Spatial Representation
 
-[Read Chapter 4](https://spatial-agi.github.io/read/chapter-4/) · [Chapter references](bib/chapters/04.md) · [本章中文清单](zh-CN/04.md)
+[Read Chapter 4](https://spatial-agi.github.io/read/chapter-4/) · [Chapter references](bib/chapters/04.md) · [本章中文清单](README.zh-CN.md#sec-4)
 
 <a name="sec-4-1"></a>
 
@@ -735,7 +735,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 5. Cross-Modal Spatial Representation
 
-[Read Chapter 5](https://spatial-agi.github.io/read/chapter-5/) · [Chapter references](bib/chapters/05.md) · [本章中文清单](zh-CN/05.md)
+[Read Chapter 5](https://spatial-agi.github.io/read/chapter-5/) · [Chapter references](bib/chapters/05.md) · [本章中文清单](README.zh-CN.md#sec-5)
 
 <a name="sec-5-1"></a>
 
@@ -877,7 +877,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 6. Spatial Perception
 
-[Read Chapter 6](https://spatial-agi.github.io/read/chapter-6/) · [Chapter references](bib/chapters/06.md) · [本章中文清单](zh-CN/06.md)
+[Read Chapter 6](https://spatial-agi.github.io/read/chapter-6/) · [Chapter references](bib/chapters/06.md) · [本章中文清单](README.zh-CN.md#sec-6)
 
 <a name="sec-6-1"></a>
 
@@ -1671,7 +1671,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 7. Spatial Reasoning
 
-[Read Chapter 7](https://spatial-agi.github.io/read/chapter-7/) · [Chapter references](bib/chapters/07.md) · [本章中文清单](zh-CN/07.md)
+[Read Chapter 7](https://spatial-agi.github.io/read/chapter-7/) · [Chapter references](bib/chapters/07.md) · [本章中文清单](README.zh-CN.md#sec-7)
 
 <a name="sec-7-1"></a>
 
@@ -2472,7 +2472,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 8. Spatial Reconstruction and Generation
 
-[Read Chapter 8](https://spatial-agi.github.io/read/chapter-8/) · [Chapter references](bib/chapters/08.md) · [本章中文清单](zh-CN/08.md)
+[Read Chapter 8](https://spatial-agi.github.io/read/chapter-8/) · [Chapter references](bib/chapters/08.md) · [本章中文清单](README.zh-CN.md#sec-8)
 
 <a name="sec-8-1"></a>
 
@@ -3392,7 +3392,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 9. Spatial Intelligence for Embodied Systems
 
-[Read Chapter 9](https://spatial-agi.github.io/read/chapter-9/) · [Chapter references](bib/chapters/09.md) · [本章中文清单](zh-CN/09.md)
+[Read Chapter 9](https://spatial-agi.github.io/read/chapter-9/) · [Chapter references](bib/chapters/09.md) · [本章中文清单](README.zh-CN.md#sec-9)
 
 <a name="sec-9-1"></a>
 
@@ -3619,7 +3619,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 10. Spatial Intelligence for Virtual Realities
 
-[Read Chapter 10](https://spatial-agi.github.io/read/chapter-10/) · [Chapter references](bib/chapters/10.md) · [本章中文清单](zh-CN/10.md)
+[Read Chapter 10](https://spatial-agi.github.io/read/chapter-10/) · [Chapter references](bib/chapters/10.md) · [本章中文清单](README.zh-CN.md#sec-10)
 
 <a name="sec-10-1"></a>
 
@@ -3687,7 +3687,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 11. Spatial Intelligence for Geo-spatial Systems
 
-[Read Chapter 11](https://spatial-agi.github.io/read/chapter-11/) · [Chapter references](bib/chapters/11.md) · [本章中文清单](zh-CN/11.md)
+[Read Chapter 11](https://spatial-agi.github.io/read/chapter-11/) · [Chapter references](bib/chapters/11.md) · [本章中文清单](README.zh-CN.md#sec-11)
 
 <a name="sec-11-1"></a>
 
@@ -3833,7 +3833,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 12. Spatial Intelligence for Biomedicine and Natural Sciences
 
-[Read Chapter 12](https://spatial-agi.github.io/read/chapter-12/) · [Chapter references](bib/chapters/12.md) · [本章中文清单](zh-CN/12.md)
+[Read Chapter 12](https://spatial-agi.github.io/read/chapter-12/) · [Chapter references](bib/chapters/12.md) · [本章中文清单](README.zh-CN.md#sec-12)
 
 <a name="sec-12-1"></a>
 
@@ -3931,7 +3931,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 13. Spatial Intelligence for Intelligent Assistance
 
-[Read Chapter 13](https://spatial-agi.github.io/read/chapter-13/) · [Chapter references](bib/chapters/13.md) · [本章中文清单](zh-CN/13.md)
+[Read Chapter 13](https://spatial-agi.github.io/read/chapter-13/) · [Chapter references](bib/chapters/13.md) · [本章中文清单](README.zh-CN.md#sec-13)
 
 <a name="sec-13-2"></a>
 
@@ -4086,7 +4086,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 14. Spatial Intelligence for Others
 
-[Read Chapter 14](https://spatial-agi.github.io/read/chapter-14/) · [Chapter references](bib/chapters/14.md) · [本章中文清单](zh-CN/14.md)
+[Read Chapter 14](https://spatial-agi.github.io/read/chapter-14/) · [Chapter references](bib/chapters/14.md) · [本章中文清单](README.zh-CN.md#sec-14)
 
 <a name="sec-14-1"></a>
 
@@ -4235,7 +4235,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 15. Foundations: What Spatial Intelligence Requires
 
-[Read Chapter 15](https://spatial-agi.github.io/read/chapter-15/) · [Chapter references](bib/chapters/15.md) · [本章中文清单](zh-CN/15.md)
+[Read Chapter 15](https://spatial-agi.github.io/read/chapter-15/) · [Chapter references](bib/chapters/15.md) · [本章中文清单](README.zh-CN.md#sec-15)
 
 <a name="sec-15-1"></a>
 
@@ -4312,7 +4312,7 @@ A reading list for the [Spatial Intelligence handbook](https://spatial-agi.githu
 
 ## 16. Research Gaps and Future Directions
 
-[Read Chapter 16](https://spatial-agi.github.io/read/chapter-16/) · [Chapter references](bib/chapters/16.md) · [本章中文清单](zh-CN/16.md)
+[Read Chapter 16](https://spatial-agi.github.io/read/chapter-16/) · [Chapter references](bib/chapters/16.md) · [本章中文清单](README.zh-CN.md#sec-16)
 
 <a name="sec-16-1"></a>
 

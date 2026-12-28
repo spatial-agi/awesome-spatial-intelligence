@@ -34,7 +34,7 @@ One paper per pull request is preferred, unless the papers form an obvious clust
 
 ## Chinese reading list
 
-[简体中文](README.zh-CN.md) links to one reading list per chapter. If you also update a translation, add the entry to the matching file in `zh-CN/` (for example, [Chapter 7](zh-CN/07.md)). Keep the original title after the translation, as in `**中文译名**（Original English Title）`, and use the same links, badges and date as in the English entry. Include the badge definition at the end of the chapter if it is new to that file.
+[简体中文](README.zh-CN.md) follows the same section numbering and order as the English README. If you also update the translation, place the entry in the corresponding section of that file, for example [Chapter 7](README.zh-CN.md#sec-7). Keep the original title after the translation, as in `**中文译名**（Original English Title）`, and use the same links, badges and date as in the English entry. Add any new badge definition at the end of the file.
 
 ## Entry format
 
